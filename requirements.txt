@@ -1,0 +1,8 @@
+torch>=2.3
+transformers>=4.46
+datasets>=2.20
+peft>=0.12
+accelerate>=0.33
+evaluate>=0.4
+sacrebleu>=2.4
+jupyter
